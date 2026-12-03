@@ -1,0 +1,307 @@
+\begin{thebibliography}{}
+
+\bibitem[Altman, 1968]{altman1968financial}
+Altman, E.~I. (1968).
+\newblock Financial ratios, discriminant analysis and the prediction of
+  corporate bankruptcy.
+\newblock {\em The Journal of Finance}, 23(4):589--609.
+
+\bibitem[Altman et~al., 1995]{altman1995emerging}
+Altman, E.~I., Hartzell, J., and Peck, M. (1995).
+\newblock An emerging market credit scoring system for corporate bonds.
+\newblock In {\em Emerging Markets Capital Flows}, pages 1--21. New York
+  University Salomon Center.
+
+\bibitem[Altman et~al., 2017]{altman2017financial}
+Altman, E.~I., Iwanicz-Drozdowska, M., Laitinen, E.~K., and Suvas, A. (2017).
+\newblock Financial distress prediction in an international context: A review
+  and empirical analysis of altman's z-score model.
+\newblock {\em Journal of International Financial Management \& Accounting},
+  28(2):131--171.
+
+\bibitem[Asquith et~al., 1994]{asquith1994anatomy}
+Asquith, P., Gertner, R., and Scharfstein, D. (1994).
+\newblock Anatomy of financial distress: An examination of junk-bond issuers.
+\newblock {\em The Quarterly Journal of Economics}, 109(3):625--658.
+
+\bibitem[Bailey et~al., 2014]{bailey2014pseudo}
+Bailey, D.~H., Borwein, J.~M., L{\'o}pez~de Prado, M., and Zhu, Q.~J. (2014).
+\newblock Pseudo-mathematics and financial charlatanism: The effects of
+  backtest overfitting on out-of-sample performance.
+\newblock {\em Notices of the American Mathematical Society}, 61(5):458--471.
+
+\bibitem[Barboza et~al., 2017]{barboza2017machine}
+Barboza, F., Kimura, H., and Altman, E. (2017).
+\newblock Machine learning models and bankruptcy prediction.
+\newblock {\em Expert Systems with Applications}, 83:405--417.
+
+\bibitem[Bauer and Agarwal, 2014]{bauer2014are}
+Bauer, J. and Agarwal, V. (2014).
+\newblock Are hazard models superior to traditional bankruptcy prediction
+  approaches? a comprehensive test.
+\newblock {\em Journal of Banking \& Finance}, 40:432--442.
+
+\bibitem[Beaver, 1966]{beaver1966financial}
+Beaver, W.~H. (1966).
+\newblock Financial ratios as predictors of failure.
+\newblock {\em Journal of Accounting Research}, 4:71--111.
+
+\bibitem[Bharath and Shumway, 2008]{bharath2008forecasting}
+Bharath, S.~T. and Shumway, T. (2008).
+\newblock Forecasting default with the merton distance to default model.
+\newblock {\em The Review of Financial Studies}, 21(3):1339--1369.
+
+\bibitem[Breiman, 2001]{breiman2001random}
+Breiman, L. (2001).
+\newblock Random forests.
+\newblock {\em Machine Learning}, 45:5--32.
+
+\bibitem[B{\"u}cker et~al., 2022]{bucker2022transparency}
+B{\"u}cker, M., Szepannek, G., Gosiewska, A., and Biecek, P. (2022).
+\newblock Transparency, auditability, and explainability of machine learning
+  models in credit scoring.
+\newblock {\em Journal of the Operational Research Society}, 73:70--90.
+
+\bibitem[Bussmann et~al., 2021]{bussmann2021explainable}
+Bussmann, N., Giudici, P., Marinelli, D., and Papenbrock, J. (2021).
+\newblock Explainable machine learning in credit risk management.
+\newblock {\em Computational Economics}, 57:203--216.
+
+\bibitem[Campbell et~al., 2008]{campbell2008search}
+Campbell, J.~Y., Hilscher, J., and Szilagyi, J. (2008).
+\newblock In search of distress risk.
+\newblock {\em The Journal of Finance}, 63(6):2899--2939.
+
+\bibitem[Cano et~al., 2019]{cano2019monotonic}
+Cano, J.-R., Guti{\'e}rrez, P.~A., Krawczyk, B., Wo{\'z}niak, M., and
+  Garc{\'\i}a, S. (2019).
+\newblock Monotonic classification: An overview on algorithms, performance
+  measures and data sets.
+\newblock {\em Neurocomputing}, 341:168--182.
+
+\bibitem[Chava and Jarrow, 2004]{chava2004bankruptcy}
+Chava, S. and Jarrow, R.~A. (2004).
+\newblock Bankruptcy prediction with industry effects.
+\newblock {\em Review of Finance}, 8(4):537--569.
+
+\bibitem[Chen and Guestrin, 2016]{chen2016xgboost}
+Chen, T. and Guestrin, C. (2016).
+\newblock {XGBoost}: A scalable tree boosting system.
+\newblock In {\em Proceedings of the 22nd ACM SIGKDD International Conference
+  on Knowledge Discovery and Data Mining}, pages 785--794.
+
+\bibitem[du~Jardin, 2015]{dujardin2015bankruptcy}
+du~Jardin, P. (2015).
+\newblock Bankruptcy prediction using terminal failure processes.
+\newblock {\em European Journal of Operational Research}, 242:286--303.
+
+\bibitem[Duffie et~al., 2007]{duffie2007multi}
+Duffie, D., Saita, L., and Wang, K. (2007).
+\newblock Multi-period corporate default prediction with stochastic covariates.
+\newblock {\em Journal of Financial Economics}, 83(3):635--665.
+
+\bibitem[Dumitrescu et~al., 2022]{dumitrescu2022machine}
+Dumitrescu, E., Hu{\'e}, S., Hurlin, C., and Tokpavi, S. (2022).
+\newblock Machine learning for credit scoring: Improving logistic regression
+  with non-linear decision-tree effects.
+\newblock {\em European Journal of Operational Research}, 297(3):1178--1192.
+
+\bibitem[Geng et~al., 2015]{geng2015prediction}
+Geng, R., Bose, I., and Chen, X. (2015).
+\newblock Prediction of financial distress: An empirical study of listed
+  chinese companies using data mining.
+\newblock {\em European Journal of Operational Research}, 241:236--247.
+
+\bibitem[Gunnarsson et~al., 2021]{gunnarsson2021deep}
+Gunnarsson, B.~R., vanden Broucke, S., Baesens, B., {\'O}skarsd{\'o}ttir, M.,
+  and Lemahieu, W. (2021).
+\newblock Deep learning for credit scoring: Do or don't?
+\newblock {\em European Journal of Operational Research}, 295:292--305.
+
+\bibitem[Gupta et~al., 2016]{gupta2016monotonic}
+Gupta, M., Cotter, A., Pfeifer, J., Voevodski, K., Canini, K., Mangylov, A.,
+  Moczydlowski, W., and Van~Esbroeck, A. (2016).
+\newblock Monotonic calibrated interpolated look-up tables.
+\newblock {\em Journal of Machine Learning Research}, 17(109):1--47.
+
+\bibitem[Hillegeist et~al., 2004]{hillegeist2004assessing}
+Hillegeist, S.~A., Keating, E.~K., Cram, D.~P., and Lundstedt, K.~G. (2004).
+\newblock Assessing the probability of bankruptcy.
+\newblock {\em Review of Accounting Studies}, 341:5--34.
+
+\bibitem[Hosaka, 2019]{hosaka2019bankruptcy}
+Hosaka, T. (2019).
+\newblock Bankruptcy prediction using imaged financial ratios and convolutional
+  neural networks.
+\newblock {\em Expert Systems with Applications}, 117:287--299.
+
+\bibitem[Jones et~al., 2017]{jones2017predicting}
+Jones, S., Johnstone, D., and Wilson, R. (2017).
+\newblock Predicting corporate bankruptcy: An evaluation of alternative
+  statistical frameworks.
+\newblock {\em Journal of Business Finance \& Accounting}, 44(1-2):3--34.
+
+\bibitem[Karniadakis et~al., 2021]{karniadakis2021physics}
+Karniadakis, G.~E., Kevrekidis, I.~G., Lu, L., Perdikaris, P., Wang, S., and
+  Yang, L. (2021).
+\newblock Physics-informed machine learning.
+\newblock {\em Nature Reviews Physics}, 3(6):422--440.
+
+\bibitem[Ke et~al., 2017]{ke2017lightgbm}
+Ke, G., Meng, Q., Finley, T., Wang, T., Chen, W., Ma, W., Ye, Q., and Liu,
+  T.-Y. (2017).
+\newblock {LightGBM}: A highly efficient gradient boosting decision tree.
+\newblock In {\em Advances in Neural Information Processing Systems (NeurIPS)},
+  volume~30, pages 3146--3154.
+
+\bibitem[Kraus and Litzenberger, 1973]{kraus1973state}
+Kraus, A. and Litzenberger, R.~H. (1973).
+\newblock A state-preference model of optimal financial leverage.
+\newblock {\em The Journal of Finance}, 28(4):911--922.
+
+\bibitem[Kumar and Ravi, 2007]{kumar2007bankruptcy}
+Kumar, P.~R. and Ravi, V. (2007).
+\newblock Bankruptcy prediction in banks and firms via statistical and
+  intelligent techniques--a review.
+\newblock {\em European Journal of Operational Research}, 180:1--28.
+
+\bibitem[Lessmann et~al., 2015]{lessmann2015benchmarking}
+Lessmann, S., Baesens, B., Seow, H.-V., and Thomas, L.~C. (2015).
+\newblock Benchmarking state-of-the-art classification algorithms for credit
+  scoring: An update of research.
+\newblock {\em European Journal of Operational Research}, 247:124--136.
+
+\bibitem[L{\'o}pez~de Prado, 2018]{lopez2018advances}
+L{\'o}pez~de Prado, M. (2018).
+\newblock {\em Advances in Financial Machine Learning}.
+\newblock John Wiley \& Sons.
+
+\bibitem[Lundberg and Lee, 2017]{lundberg2017unified}
+Lundberg, S.~M. and Lee, S.-I. (2017).
+\newblock A unified approach to interpreting model predictions.
+\newblock In {\em Advances in Neural Information Processing Systems (NeurIPS)},
+  volume~30, pages 4765--4774.
+
+\bibitem[Mai et~al., 2019]{mai2019deep}
+Mai, F., Tian, S., Lee, C., and Ma, L. (2019).
+\newblock Deep learning for bankruptcy prediction: Textual disclosures and
+  accounting variables.
+\newblock {\em Journal of Banking \& Finance}, 100:262--282.
+
+\bibitem[Merton, 1974]{merton1974pricing}
+Merton, R.~C. (1974).
+\newblock On the pricing of corporate debt: The risk structure of interest
+  rates.
+\newblock {\em The Journal of Finance}, 29(2):449--470.
+
+\bibitem[Myers, 1984]{myers1984capital}
+Myers, S.~C. (1984).
+\newblock The capital structure puzzle.
+\newblock {\em The Journal of Finance}, 39(3):574--592.
+
+\bibitem[Ohlson, 1980]{ohlson1980financial}
+Ohlson, J.~A. (1980).
+\newblock Financial ratios and the probabilistic prediction of bankruptcy.
+\newblock {\em Journal of Accounting Research}, 18:109--131.
+
+\bibitem[Pham Vo~Ninh et~al., 2018]{pham2018financial}
+Pham Vo~Ninh, B., Do~Thanh, T., and Vo~Hong, D. (2018).
+\newblock Financial distress and bankruptcy prediction: An appropriate model
+  for listed firms in {Vietnam}.
+\newblock {\em Economic Systems}, 42(4):616--624.
+
+\bibitem[Pindado et~al., 2008]{pindado2008estimating}
+Pindado, J., Rodrigues, L., and de~la Torre, C. (2008).
+\newblock Estimating financial distress likelihood.
+\newblock {\em Journal of Business Research}, 61(9):995--1003.
+
+\bibitem[Prokhorenkova et~al., 2018]{prokhorenkova2018catboost}
+Prokhorenkova, L., Gusev, G., Vorobev, A., Dorogush, A.~V., and Gulin, A.
+  (2018).
+\newblock {CatBoost}: Unbiased boosting with categorical features.
+\newblock In {\em Advances in Neural Information Processing Systems (NeurIPS)},
+  volume~31, pages 6638--6648.
+
+\bibitem[Raissi et~al., 2019]{raissi2019physics}
+Raissi, M., Perdikaris, P., and Karniadakis, G.~E. (2019).
+\newblock Physics-informed neural networks: A deep learning framework for
+  solving forward and inverse problems involving nonlinear partial differential
+  equations.
+\newblock {\em Journal of Computational Physics}, 378:686--707.
+
+\bibitem[Runje and Shankaranarayana, 2023]{runje2023constrained}
+Runje, D. and Shankaranarayana, S.~M. (2023).
+\newblock Constrained monotonic neural networks.
+\newblock In {\em Proceedings of the 40th International Conference on Machine
+  Learning (ICML)}, volume 202, pages 29338--29353. PMLR.
+
+\bibitem[Shumway, 2001]{shumway2001forecasting}
+Shumway, T. (2001).
+\newblock Forecasting bankruptcy more accurately: A simple hazard model.
+\newblock {\em The Journal of Business}, 74:101--124.
+
+\bibitem[Sill, 1997]{sill1997monotonic}
+Sill, J. (1997).
+\newblock Monotonic networks.
+\newblock In {\em Advances in Neural Information Processing Systems (NIPS)},
+  volume~10, pages 661--667.
+
+\bibitem[Sundararajan et~al., 2017]{sundararajan2017axiomatic}
+Sundararajan, M., Taly, A., and Yan, Q. (2017).
+\newblock Axiomatic attribution for deep networks.
+\newblock In {\em Proceedings of the 34th International Conference on Machine
+  Learning (ICML)}, volume~70, pages 3319--3328. PMLR.
+
+\bibitem[Tinoco and Wilson, 2013]{tinoco2013financial}
+Tinoco, M.~H. and Wilson, N. (2013).
+\newblock Financial distress and bankruptcy prediction among listed companies
+  using accounting, market and macroeconomic variables.
+\newblock {\em International Review of Financial Analysis}, 30:394--419.
+
+\bibitem[Tran et~al., 2022]{tran2022explainable}
+Tran, K.~L., Le, H.~A., Nguyen, T.~H., and Nguyen, D.~T. (2022).
+\newblock Explainable machine learning for financial distress prediction:
+  Evidence from {Vietnam}.
+\newblock {\em Data}, 7(11):160.
+
+\bibitem[Tran et~al., 2023]{tran2023examining}
+Tran, T., Nguyen, N.~H., Le, B.~T., Vu, N.~T., and Vo, D.~H. (2023).
+\newblock Examining financial distress of the {Vietnamese} listed firms using
+  accounting-based models.
+\newblock {\em PLOS ONE}, 18(5):e0284451.
+
+\bibitem[Veganzones and S{\'e}verin, 2018]{veganzones2018investigation}
+Veganzones, D. and S{\'e}verin, E. (2018).
+\newblock An investigation of bankruptcy prediction in imbalanced datasets.
+\newblock {\em Decision Support Systems}, 112:111--124.
+
+\bibitem[Vo et~al., 2019]{vo2019corporate}
+Vo, D.~H., Pham, B. N.~V., Ho, C.~M., and McAleer, M. (2019).
+\newblock Corporate financial distress of industry level listings in {Vietnam}.
+\newblock {\em Journal of Risk and Financial Management}, 12(4):155.
+
+\bibitem[Vu et~al., 2023]{vu2023lasso}
+Vu, N.~T., Nguyen, N.~H., Tran, T., Le, B.~T., and Vo, D.~H. (2023).
+\newblock A {LASSO}-based model for financial distress of the {Vietnamese}
+  listed firms: Does the covid-19 pandemic matter?
+\newblock {\em Cogent Economics \& Finance}, 11:2210361.
+
+\bibitem[You et~al., 2017]{you2017deep}
+You, S., Ding, D., Canini, K., Pfeifer, J., and Gupta, M. (2017).
+\newblock Deep lattice networks and partial monotonic functions.
+\newblock In {\em Advances in Neural Information Processing Systems (NeurIPS)},
+  volume~30, pages 2981--2989.
+
+\bibitem[Zi{\k{e}}ba et~al., 2016]{zieba2016ensemble}
+Zi{\k{e}}ba, M., Tomczak, S.~K., and Tomczak, J.~M. (2016).
+\newblock Ensemble boosted trees with synthetic features generation in
+  application to bankruptcy prediction.
+\newblock {\em Expert Systems with Applications}, 58:93--101.
+
+\bibitem[Zmijewski, 1984]{zmijewski1984methodological}
+Zmijewski, M.~E. (1984).
+\newblock Methodological issues related to the estimation of financial distress
+  prediction models.
+\newblock {\em Journal of Accounting Research}, 22:59--82.
+
+\end{thebibliography}
