@@ -216,7 +216,7 @@
   \let\@mkboth\@gobbletwo
   \def\@oddhead{\@runninghead}
   \def\@evenhead{\@oddhead}
-  \def\@evenfoot{{\color[gray]{0.2}\small{\itshape\journalname}\hfill\volinfo, \pageinfo}}
+  \def\@evenfoot{{\color[gray]{0.2}\small{\itshape\journalname}\hfill}}
   \def\@oddfoot{\@evenfoot}
 }
 
